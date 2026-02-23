@@ -219,7 +219,7 @@ export const WorldBookScreen: React.FC = () => {
   if (editingCharId || isCreatingChar) {
     return (
       <div className="h-full flex flex-col bg-white">
-        <div className="h-14 px-4 flex items-center justify-between bg-gray-50 border-b border-gray-100">
+        <div className="h-[88px] pt-8 px-4 flex items-center justify-between bg-gray-50">
           <button onClick={() => { setEditingCharId(null); setIsCreatingChar(false); }} className="p-2 -ml-2 hover:bg-gray-200 rounded-full">
             <ChevronLeft size={24} />
           </button>
@@ -362,7 +362,7 @@ export const WorldBookScreen: React.FC = () => {
 
   return (
     <div className="h-full flex flex-col bg-[#FDF6F6]">
-      <div className="h-14 px-4 flex items-center justify-between bg-white/80 backdrop-blur-sm border-b border-gray-100">
+      <div className="h-[88px] pt-8 px-4 flex items-center justify-between bg-white/80 backdrop-blur-sm">
         <button onClick={goBack} className="p-2 -ml-2 hover:bg-gray-100 rounded-full">
           <ChevronLeft size={24} />
         </button>
@@ -393,7 +393,7 @@ export const WorldBookScreen: React.FC = () => {
       </div>
 
       {/* Tabs */}
-      <div className="flex p-2 bg-white border-b border-gray-100">
+      <div className="flex p-2 bg-white">
         <button 
           onClick={() => setActiveTab('roles')}
           className={`flex-1 py-2 rounded-lg text-sm font-medium flex items-center justify-center gap-2 transition-colors ${activeTab === 'roles' ? 'bg-pink-100 text-pink-600' : 'text-gray-500 hover:bg-gray-50'}`}

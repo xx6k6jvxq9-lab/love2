@@ -7,7 +7,7 @@ export const WalletScreen: React.FC = () => {
 
   return (
     <div className="h-full flex flex-col bg-gray-50">
-      <div className="h-14 px-4 flex items-center justify-between bg-white border-b border-gray-100">
+      <div className="h-[88px] pt-8 px-4 flex items-center justify-between bg-white">
         <button onClick={goBack} className="p-2 -ml-2 hover:bg-gray-100 rounded-full">
           <ChevronLeft size={24} />
         </button>

@@ -43,7 +43,7 @@ export const MomentsScreen: React.FC<MomentsScreenProps> = ({ onBack }) => {
   if (isPosting) {
     return (
       <div className="h-full flex flex-col bg-white">
-        <div className="h-14 px-4 flex items-center justify-between bg-gray-50 border-b border-gray-100">
+        <div className="h-[88px] pt-8 px-4 flex items-center justify-between bg-gray-50">
           <button onClick={() => setIsPosting(false)} className="text-gray-600">取消</button>
           <span className="font-semibold">发表动态</span>
           <button 
@@ -72,7 +72,7 @@ export const MomentsScreen: React.FC<MomentsScreenProps> = ({ onBack }) => {
       <div className="relative">
         <div className="h-64 bg-gradient-to-b from-pink-200 to-purple-200 relative overflow-hidden">
             <img src="https://picsum.photos/seed/cover/800/600" className="w-full h-full object-cover opacity-80" alt="cover" />
-            <div className="absolute top-4 left-4 z-10">
+            <div className="absolute top-12 left-4 z-10">
                 <button onClick={handleBack} className="p-2 bg-black/20 backdrop-blur-md rounded-full text-white">
                     <ChevronLeft size={24} />
                 </button>

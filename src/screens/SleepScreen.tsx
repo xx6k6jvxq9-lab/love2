@@ -24,7 +24,7 @@ export const SleepScreen: React.FC = () => {
 
   return (
     <div className="h-full flex flex-col bg-[#1A1B26] text-white">
-      <div className="h-14 px-4 flex items-center justify-between border-b border-white/10">
+      <div className="h-[88px] pt-8 px-4 flex items-center justify-between">
         <button onClick={goBack} className="p-2 -ml-2 hover:bg-white/10 rounded-full">
           <ChevronLeft size={24} />
         </button>

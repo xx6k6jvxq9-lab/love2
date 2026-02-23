@@ -91,7 +91,7 @@ export default function ChatApp({ character, messages, onBack, onSendMessage }: 
   return (
     <div className="flex flex-col h-full bg-[#FDF8F5]">
       {/* Header */}
-      <div className="flex items-center justify-between px-4 py-3 bg-white/80 backdrop-blur-md border-b border-pink-100 z-10 sticky top-0">
+      <div className="flex items-center justify-between px-4 pt-11 pb-3 bg-white/80 backdrop-blur-md z-10 sticky top-0">
         <button onClick={onBack} className="p-2 -ml-2 text-pink-400 hover:bg-pink-50 rounded-full transition-colors">
           <ChevronLeft className="w-6 h-6" />
         </button>

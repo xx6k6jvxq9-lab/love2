@@ -392,7 +392,7 @@ export const ChatScreen: React.FC = () => {
         style={{ backgroundImage: activeCharacter.chatSettings?.backgroundImage ? `url(${activeCharacter.chatSettings.backgroundImage})` : undefined }}
       >
         {/* Chat Header */}
-        <div className="h-14 px-4 flex items-center justify-between bg-white/80 backdrop-blur-sm border-b border-gray-100 z-10">
+        <div className="h-[88px] pt-8 px-4 flex items-center justify-between bg-white/80 backdrop-blur-sm z-10">
           <button onClick={goBack} className="p-2 -ml-2 hover:bg-gray-100 rounded-full">
             <ChevronLeft size={24} className="text-gray-700" />
           </button>
@@ -687,7 +687,7 @@ export const ChatScreen: React.FC = () => {
   return (
     <div className="h-full flex flex-col bg-white relative">
       {/* Header */}
-      <div className="h-14 px-4 flex items-center justify-between bg-gray-50 border-b border-gray-100">
+      <div className="h-[88px] pt-8 px-4 flex items-center justify-between bg-gray-50">
         {activeTab === 'chats' && (
           <>
             <button onClick={goBack} className="p-2 -ml-2 hover:bg-gray-200 rounded-full">

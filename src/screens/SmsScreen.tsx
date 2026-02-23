@@ -52,7 +52,7 @@ export const SmsScreen: React.FC = () => {
         </div>
 
         {/* iOS Header - Glass */}
-        <div className="h-12 px-2 flex items-center justify-between bg-white/10 backdrop-blur-md border-b border-white/10 z-10 sticky top-0">
+        <div className="h-[80px] pt-8 px-2 flex items-center justify-between bg-white/10 backdrop-blur-md z-10 sticky top-0">
           <button 
             onClick={() => setActiveChatId(null)} 
             className="flex items-center text-blue-300 -ml-1 pr-2 active:opacity-70"
@@ -140,7 +140,7 @@ export const SmsScreen: React.FC = () => {
       </div>
 
       {/* iOS List Header */}
-      <div className="px-4 pt-4 pb-2 flex items-center justify-between z-10">
+      <div className="px-4 pt-12 pb-2 flex items-center justify-between z-10">
         <button onClick={goBack} className="text-blue-300 text-[17px] flex items-center active:opacity-70">
            <ChevronLeft size={24} className="-ml-2" />
            <span className="-ml-1">主屏幕</span>

@@ -18,7 +18,7 @@ const PlaceholderApp: React.FC<{ title: string }> = ({ title }) => {
   const { goBack } = useApp();
   return (
     <div className="h-full flex flex-col bg-white">
-      <div className="h-14 px-4 flex items-center gap-2 border-b border-gray-100">
+      <div className="h-[88px] pt-8 px-4 flex items-center gap-2">
         <button onClick={goBack} className="p-2 -ml-2 hover:bg-gray-100 rounded-full">
           <ChevronLeft size={24} />
         </button>
@@ -72,7 +72,7 @@ export const PhoneContainer: React.FC = () => {
           </div>
 
           {/* Safe Area Spacer for Status Bar */}
-          <div className={`flex-1 flex flex-col overflow-hidden ${activeApp ? 'pt-8' : ''}`}>
+          <div className="flex-1 flex flex-col overflow-hidden">
             {renderContent()}
           </div>
         </div>

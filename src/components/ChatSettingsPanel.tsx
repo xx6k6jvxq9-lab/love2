@@ -251,7 +251,7 @@ export const ChatSettingsPanel: React.FC<ChatSettingsPanelProps> = ({
   return (
     <div className="h-full flex flex-col bg-[#F5F5F7]">
       {/* Header */}
-      <div className="h-14 px-4 flex items-center justify-between bg-white/80 backdrop-blur-sm border-b border-gray-100 sticky top-0 z-10">
+      <div className="h-[88px] pt-8 px-4 flex items-center justify-between bg-white/80 backdrop-blur-sm sticky top-0 z-10">
         <button onClick={onBack} className="p-2 -ml-2 hover:bg-gray-100 rounded-full">
           <ChevronLeft size={24} />
         </button>
